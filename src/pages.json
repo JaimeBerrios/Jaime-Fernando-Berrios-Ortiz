@@ -1,0 +1,453 @@
+[
+  {
+    "slug": "sobre-mi",
+    "title": "Sobre Jaime Berrios",
+    "description": "Conoce el perfil profesional de Jaime Berrios: sistemas, soporte técnico, infraestructura, redes, liderazgo operativo y analítica digital en San Miguel.",
+    "kind": "service",
+    "draft": false,
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "Perfil técnico con enfoque operativo"
+      },
+      {
+        "type": "p",
+        "text": "Jaime Fernando Berrios Ortiz es estudiante avanzado de Ingeniería en Sistemas y Computación con trayectoria estable dentro de Grupo Lorena, donde ha avanzado desde atención al cliente y caja hasta gerencia de sucursal y coordinación de marketing digital."
+      },
+      {
+        "type": "p",
+        "text": "Su perfil combina soporte a usuarios, resolución de incidencias, sistemas POS, redes, administración básica de Windows/Linux, analítica digital y optimización de activos web."
+      },
+      {
+        "type": "h3",
+        "text": "Qué puedo resolver"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Incidencias técnicas en usuarios, equipos, periféricos y sistemas POS.",
+          "Organización de procesos, documentación y capacitación operativa.",
+          "Revisión de redes, cableado, direccionamiento IP y access points.",
+          "Medición de activos digitales con Google Analytics y Tag Manager."
+        ]
+      },
+      {
+        "type": "link",
+        "text": "Contactar por LinkedIn",
+        "href": "https://www.linkedin.com/in/jaimeberrios08/"
+      }
+    ]
+  },
+  {
+    "slug": "soporte-tecnico",
+    "title": "Soporte Técnico en San Miguel",
+    "description": "Soporte técnico en San Miguel, El Salvador para usuarios, equipos, periféricos, Windows, Linux, sistemas POS e incidencias operativas.",
+    "kind": "service",
+    "draft": false,
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "Contacto directo"
+      },
+      {
+        "type": "p",
+        "text": "LinkedIn: jaimeberrios08"
+      },
+      {
+        "type": "h2",
+        "text": "Diagnóstico, resolución y seguimiento de incidencias técnicas"
+      },
+      {
+        "type": "p",
+        "text": "Experiencia en soporte de primera línea, atención a usuarios, sistemas de facturación, inventarios, POS y resolución de incidencias en entornos operativos reales."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Soporte a usuarios, equipos, periféricos y herramientas internas.",
+          "Administración básica de Windows, Linux, Ubuntu, Fedora, CentOS y Mac OS básico.",
+          "CLI, SSH, Samba y cuotas de disco.",
+          "Sistemas POS, facturación, reportes transaccionales e inventarios."
+        ]
+      },
+      {
+        "type": "link",
+        "text": "Solicitar soporte",
+        "href": "/#contacto"
+      }
+    ]
+  },
+  {
+    "slug": "redes-infraestructura",
+    "title": "Redes e Infraestructura",
+    "description": "Apoyo en redes e infraestructura en San Miguel: direccionamiento IP, cableado estructurado, redes inalámbricas, access points y soporte operativo.",
+    "kind": "service",
+    "draft": false,
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "Base técnica"
+      },
+      {
+        "type": "p",
+        "text": "Redes intermedias, direccionamiento IP, cableado estructurado y redes inalámbricas."
+      },
+      {
+        "type": "h2",
+        "text": "Configuración y soporte para redes locales"
+      },
+      {
+        "type": "p",
+        "text": "Revisión, ordenamiento y apoyo de infraestructura técnica para negocios o equipos que necesitan conectividad estable."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Revisión de cableado estructurado y puntos de red.",
+          "Apoyo en direccionamiento IP y redes locales.",
+          "Instalación y configuración de access points.",
+          "Documentación de configuraciones."
+        ]
+      },
+      {
+        "type": "link",
+        "text": "Consultar infraestructura",
+        "href": "/#contacto"
+      }
+    ]
+  },
+  {
+    "slug": "desarrollo-web",
+    "title": "Desarrollo Web en San Miguel",
+    "description": "Desarrollo web en San Miguel: sitios responsive, portafolios, páginas informativas, HTML, CSS, JavaScript, GitHub y mantenimiento web.",
+    "kind": "service",
+    "draft": false,
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "Formación web"
+      },
+      {
+        "type": "p",
+        "text": "Diseñador Web por UNIVO / USAID Puentes para el Empleo."
+      },
+      {
+        "type": "h2",
+        "text": "Sitios web claros, responsive y conectados con objetivos reales"
+      },
+      {
+        "type": "p",
+        "text": "Portafolios, páginas informativas y activos digitales que puedan mantenerse, medirse y actualizarse de forma ordenada."
+      },
+      {
+        "type": "list",
+        "items": [
+          "HTML, CSS, JavaScript y componentes responsive.",
+          "Organización de contenido para perfil profesional, servicios y contacto.",
+          "Integración con redes sociales, formularios y medición digital."
+        ]
+      },
+      {
+        "type": "link",
+        "text": "Solicitar sitio web",
+        "href": "/#contacto"
+      }
+    ]
+  },
+  {
+    "slug": "analitica-digital",
+    "title": "Analítica Digital y Trafficker",
+    "description": "Analítica digital, Google Tag Manager, Google Analytics, Meta Ads y Google Ads para activos web y plataformas digitales.",
+    "kind": "service",
+    "draft": false,
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "Herramientas"
+      },
+      {
+        "type": "p",
+        "text": "Google Analytics, Google Tag Manager, Meta Ads y Google Ads."
+      },
+      {
+        "type": "h2",
+        "text": "Medición y optimización de plataformas digitales"
+      },
+      {
+        "type": "p",
+        "text": "Auditoría técnica, despliegue y optimización de activos web, además de pauta digital en Meta Ads y Google Ads."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Revisión de etiquetas, eventos y medición mediante Google Tag Manager.",
+          "Seguimiento con Google Analytics.",
+          "Apoyo en campañas de Meta Ads y Google Ads."
+        ]
+      },
+      {
+        "type": "link",
+        "text": "Hablar sobre medición",
+        "href": "/#contacto"
+      }
+    ]
+  },
+  {
+    "slug": "servicios-tecnicos",
+    "title": "Servicios Técnicos",
+    "description": "Servicios profesionales de Jaime Berrios: soporte técnico, redes, infraestructura, analítica digital y desarrollo web.",
+    "kind": "service",
+    "draft": false,
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "Soporte ordenado"
+      },
+      {
+        "type": "p",
+        "text": "Diagnosticar, resolver, documentar y mejorar sistemas, redes, usuarios, activos web y procesos."
+      },
+      {
+        "type": "h2",
+        "text": "Soporte, infraestructura y medición digital conectados"
+      },
+      {
+        "type": "p",
+        "text": "Apoyo técnico enfocado en usuarios, equipos, periféricos, redes locales, sistemas POS, activos web, analítica digital y documentación de procesos."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Diagnóstico inicial del incidente o requerimiento.",
+          "Configuración y soporte en Windows, Linux, CLI, SSH, Samba y redes.",
+          "Seguimiento documentado para facilitar mantenimiento."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "activos-digitales-medicion",
+    "title": "Activos Digitales y Medición",
+    "description": "Detalle de proyecto sobre activos digitales, medición web, Google Tag Manager, Google Analytics y optimización técnica.",
+    "kind": "service",
+    "draft": false,
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "Información del proyecto"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Categoría : Sistemas, web y analítica",
+          "Objetivo : Optimizar activos digitales y medición",
+          "Herramientas : GTM, Analytics, HTML, CSS, JavaScript"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Soluciones digitales con base técnica"
+      },
+      {
+        "type": "p",
+        "text": "Organización de activos web, mejora de estructura, conexión de medición con Google Tag Manager y Google Analytics, y seguimiento claro de plataformas digitales."
+      }
+    ]
+  },
+  {
+    "slug": "blog/aprendizajes-de-congreso-tecnologia",
+    "title": "Aprendizajes de un congreso de tecnología",
+    "description": "Cómo convertir aprendizajes de un congreso de tecnología en mejoras aplicables a soporte, infraestructura, redes y activos digitales.",
+    "kind": "article",
+    "draft": true,
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Aprendizaje profesional · Próximamente"
+      },
+      {
+        "type": "p",
+        "text": "Un congreso no solo sirve para escuchar charlas. También puede convertirse en una fuente de ideas aplicables a soporte, infraestructura, procesos y activos digitales."
+      },
+      {
+        "type": "h2",
+        "text": "Qué observar durante el evento"
+      },
+      {
+        "type": "p",
+        "text": "Además de los temas principales, vale la pena identificar problemas recurrentes que mencionen otros profesionales: seguridad, automatización, redes, documentación, medición, continuidad operativa o gestión de usuarios."
+      },
+      {
+        "type": "h2",
+        "text": "Cómo convertirlo en una nota útil"
+      },
+      {
+        "type": "p",
+        "text": "Después del evento, una buena publicación puede organizarse en tres partes: qué temas se discutieron, qué aprendizajes fueron más relevantes y cómo se pueden aplicar en entornos reales de trabajo."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Contexto: nombre del congreso, fecha y temas principales.",
+          "Aprendizajes: ideas técnicas o metodológicas que aportan valor.",
+          "Aplicación: cómo esas ideas pueden mejorar soporte, redes o medición digital."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Nota pendiente de actualización"
+      },
+      {
+        "type": "p",
+        "text": "Esta entrada queda lista como base. Cuando tenga el nombre del congreso, fecha, ponencias y aprendizajes reales, se puede convertir en una publicación final con experiencia propia y mejor valor SEO."
+      },
+      {
+        "type": "h2",
+        "text": "Aprendizaje aplicado a operación técnica"
+      },
+      {
+        "type": "p",
+        "text": "La idea es que cada evento, curso o congreso se traduzca en mejores criterios para diagnosticar, documentar y resolver problemas reales."
+      },
+      {
+        "type": "link",
+        "text": "Volver a Notas Técnicas",
+        "href": "/blog"
+      }
+    ]
+  },
+  {
+    "slug": "blog/documentacion-tecnica-para-soporte",
+    "title": "Documentación técnica para soporte",
+    "description": "Qué registrar en soporte técnico para dar seguimiento a incidencias, configuraciones, accesos y cambios sin depender solo de la memoria.",
+    "kind": "article",
+    "draft": false,
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Soporte técnico · 11 agosto 2026"
+      },
+      {
+        "type": "p",
+        "text": "La documentación técnica no tiene que ser extensa para ser útil. En soporte, lo más importante es que permita entender qué pasó, qué se hizo y qué debe revisarse después."
+      },
+      {
+        "type": "h2",
+        "text": "Qué conviene registrar"
+      },
+      {
+        "type": "p",
+        "text": "Una incidencia bien documentada debería incluir el usuario o área afectada, el equipo o sistema involucrado, el síntoma principal, la causa probable, la acción aplicada y el resultado final."
+      },
+      {
+        "type": "p",
+        "text": "Cuando se trata de redes, sistemas POS, equipos compartidos o plataformas digitales, también ayuda guardar capturas, nombres de equipos, direcciones IP, fechas y cualquier cambio de configuración relevante."
+      },
+      {
+        "type": "h2",
+        "text": "Por qué importa"
+      },
+      {
+        "type": "p",
+        "text": "Registrar el trabajo evita repetir diagnósticos desde cero. También facilita capacitar a otra persona, justificar cambios y detectar fallas recurrentes que no se ven cuando cada caso se atiende de forma aislada."
+      },
+      {
+        "type": "h2",
+        "text": "Una estructura simple"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Problema: qué reportó el usuario y cuándo ocurrió.",
+          "Contexto: equipo, sistema, ubicación, red o plataforma afectada.",
+          "Acción: pasos aplicados para diagnosticar y corregir.",
+          "Resultado: qué quedó funcionando y qué queda pendiente.",
+          "Seguimiento: recomendación, responsable o próxima revisión."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Con esa base, la documentación deja de ser una carga administrativa y se convierte en una herramienta para mantener continuidad operativa."
+      },
+      {
+        "type": "h2",
+        "text": "¿Necesitas ordenar soporte o procesos técnicos?"
+      },
+      {
+        "type": "p",
+        "text": "Puedo ayudarte a diagnosticar incidencias, documentar configuraciones y dejar seguimiento claro para mantenimiento."
+      },
+      {
+        "type": "link",
+        "text": "Contactar",
+        "href": "/#contacto"
+      }
+    ]
+  },
+  {
+    "slug": "blog/google-tag-manager-para-sitios-pequenos",
+    "title": "Google Tag Manager para sitios pequeños",
+    "description": "Cómo empezar con Google Tag Manager en sitios pequeños: eventos importantes, formularios, enlaces y medición básica sin sobredimensionar.",
+    "kind": "article",
+    "draft": false,
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Analítica digital · 11 agosto 2026"
+      },
+      {
+        "type": "p",
+        "text": "En un sitio pequeño, medir bien no significa instalar muchas etiquetas. Significa identificar las acciones que realmente indican interés o contacto."
+      },
+      {
+        "type": "h2",
+        "text": "Empieza por las acciones importantes"
+      },
+      {
+        "type": "p",
+        "text": "Antes de configurar etiquetas, conviene definir qué vale la pena medir: envíos de formulario, clics a WhatsApp o LinkedIn, descargas de CV, visitas a páginas de servicios y clics en botones principales."
+      },
+      {
+        "type": "h2",
+        "text": "Una implementación ordenada"
+      },
+      {
+        "type": "p",
+        "text": "Google Tag Manager ayuda a centralizar la medición, pero debe mantenerse simple. Para un sitio informativo, normalmente basta con una estructura clara de eventos, nombres consistentes y pruebas antes de publicar."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Evento de contacto: clic en correo, LinkedIn o formulario.",
+          "Evento de interés: visita a servicios o descarga de CV.",
+          "Evento de navegación: interacción con secciones clave."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Qué revisar antes de publicar"
+      },
+      {
+        "type": "p",
+        "text": "Es importante probar que las etiquetas disparen una sola vez, que los nombres sean claros y que Analytics reciba la información esperada. Una mala medición puede generar más confusión que no medir nada."
+      },
+      {
+        "type": "p",
+        "text": "La meta es tener datos suficientes para tomar mejores decisiones sin llenar el sitio de configuraciones difíciles de mantener."
+      },
+      {
+        "type": "h2",
+        "text": "¿Quieres ordenar la medición de tu sitio?"
+      },
+      {
+        "type": "p",
+        "text": "Puedo ayudarte a revisar etiquetas, eventos y reportes para que tus activos digitales tengan seguimiento útil."
+      },
+      {
+        "type": "link",
+        "text": "Ver servicio de analítica",
+        "href": "/analitica-digital"
+      }
+    ]
+  }
+]
